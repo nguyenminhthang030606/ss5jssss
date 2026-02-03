@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr = [];
+        let soSach = parseInt(prompt("Nhập số lượng sách cần nhập:"));
+        for (let i = 0; i < soSach; i++) {
+            let sach = prompt("Nhập tên sách thứ " + (i + 1) + ":");
+            arr.push(sach);            
+        }
+        console.log("Tổng số sách được trả : " + arr.length );
+        console.log("Danh sách đã trả:");
+        for (let i = 0; i < arr.length; i++) {
+            console.log((i + 1) + ". " + arr[i]);
+        }
+        
+        
+    </script>
+</body>
+</html>
